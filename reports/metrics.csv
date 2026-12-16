@@ -1,0 +1,4 @@
+image_id,status,n_objects,ocr_recognized
+sample_001,ok,2,0
+sample_hard,ok,1,0
+sample_empty,no_objects,0,0

@@ -1,0 +1,6 @@
+{
+  "image_id": "sample_empty",
+  "status": "no_objects",
+  "objects": [],
+  "model_version": "synthetic-fallback"
+}

@@ -1,0 +1,19 @@
+{
+  "image_id": "sample_001",
+  "status": "ok",
+  "objects": [
+    {
+      "class_name": "label",
+      "bbox_xyxy": [
+        80,
+        60,
+        281,
+        141
+      ],
+      "detector_confidence": 0.85,
+      "text": "",
+      "ocr_status": "empty"
+    }
+  ],
+  "model_version": "synthetic-fallback"
+}
